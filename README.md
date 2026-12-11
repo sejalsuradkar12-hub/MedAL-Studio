@@ -113,3 +113,16 @@ npm run build
 - [Dataset Ingestion & DICOM Guide](docs/DATASET_GUIDE.md)
 - [Running Comparative Experiments & Ablations](docs/EXPERIMENTS_GUIDE.md)
 - [REST API Reference](docs/API_DOCUMENTATION.md)
+## 📚 IEEE Research Publication
+
+Our research paper, **"Active Learning Based Framework for Reducing Annotation Cost in Large Medical Imaging Datasets,"** has been published in the IEEE Xplore Digital Library.
+
+- **Publisher:** IEEE
+- **Publication Platform:** IEEE Xplore
+- **Research Domain:** Artificial Intelligence, Machine Learning, Medical Imaging
+- **Research Focus:** Reducing manual annotation costs using Active Learning techniques.
+
+🔗 **IEEE Xplore Conference Proceedings:**  
+https://ieeexplore.ieee.org/xpl/conhome/11741401/proceeding
+
+This research explores Active Learning approaches to minimize annotation requirements and improve the efficiency of machine learning workflows for large-scale medical imaging datasets.
