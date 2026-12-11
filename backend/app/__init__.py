@@ -1,0 +1,1 @@
+"""MedAL Studio FastAPI Backend."""
